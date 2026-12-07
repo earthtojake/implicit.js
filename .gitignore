@@ -53,3 +53,6 @@ Thumbs.db
 
 # Local copy scratch space
 .package-copy-tmp/
+
+# Wrangler
+.wrangler/

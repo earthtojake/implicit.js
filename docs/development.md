@@ -67,6 +67,23 @@ It includes:
 The app is useful for manual testing, visual checks, and exploring model authoring
 patterns.
 
+### Deploying the Demo App
+
+The demo runs at [www.implicit.sh](https://www.implicit.sh) as a Cloudflare Worker
+(`implicit-sh`). `app/wrangler.jsonc` holds the config: the built `app/dist/` is served
+as static assets with a single-page-app fallback, and `app/worker.js` runs first to
+redirect `http://` and the bare `implicit.sh` domain to `https://www.implicit.sh`.
+`app/public/_headers` sets response headers.
+
+```bash
+cd package && npm install
+cd ../app && npm install
+npm run deploy   # vite build && wrangler deploy
+```
+
+Wrangler reads `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` from the
+environment (or uses `wrangler login`).
+
 ## Example Models
 
 Examples live in `app/public/examples/` and are indexed by
