@@ -69,10 +69,9 @@ patterns.
 
 ### Deploying the Demo App
 
-The demo runs at [www.implicit.sh](https://www.implicit.sh) as a Cloudflare Worker
-(`implicit-sh`). `app/wrangler.jsonc` holds the config: the built `app/dist/` is served
-as static assets with a single-page-app fallback, and `app/worker.js` runs first to
-redirect `http://` and the bare `implicit.sh` domain to `https://www.implicit.sh`.
+The demo runs at [implicitjs.earthtojake.com](https://implicitjs.earthtojake.com) as a Cloudflare Worker
+(`implicitjs`). `app/wrangler.jsonc` holds the config: the built `app/dist/` is served
+as static assets with a single-page-app fallback.
 `app/public/_headers` sets response headers.
 
 ```bash

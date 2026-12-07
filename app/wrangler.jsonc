@@ -1,19 +1,14 @@
-// Cloudflare Worker for the demo app: static assets from dist/ (SPA fallback),
-// with worker.js in front to redirect http and the apex domain to https://www.implicit.sh.
+// Cloudflare Worker for the demo app: static assets from dist/ with a single-page-app fallback.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "implicit-sh",
-  "main": "worker.js",
+  "name": "implicitjs",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
-    "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": true
+    "not_found_handling": "single-page-application"
   },
   "routes": [
-    { "pattern": "www.implicit.sh", "custom_domain": true },
-    { "pattern": "implicit.sh", "custom_domain": true }
+    { "pattern": "implicitjs.earthtojake.com", "custom_domain": true }
   ],
   "workers_dev": false,
   "preview_urls": false

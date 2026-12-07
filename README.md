@@ -73,7 +73,7 @@ npm run dev
 ```
 
 Open the local URL Vite prints. The live demo is at
-[implicit.sh](https://www.implicit.sh); see [Development](docs/development.md#deploying-the-demo-app)
+[implicitjs.earthtojake.com](https://implicitjs.earthtojake.com); see [Development](docs/development.md#deploying-the-demo-app)
 for how it is deployed.
 
 ## Reference
