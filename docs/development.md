@@ -74,6 +74,10 @@ The demo runs at [implicitjs.earthtojake.com](https://implicitjs.earthtojake.com
 as static assets with a single-page-app fallback.
 `app/public/_headers` sets response headers.
 
+Pushes to `main` deploy automatically: the Worker is connected to this repository through
+Cloudflare Workers Builds. Other branches and pull requests get a Preview deployment.
+To deploy by hand:
+
 ```bash
 cd package && npm install
 cd ../app && npm install
